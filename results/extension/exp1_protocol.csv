@@ -1,0 +1,5 @@
+,SVM,LR,ANN,RF
+"Raw, random split",61.12,51.95,53.94,65.95
+"Raw, LOPO",53.63,41.86,42.92,46.26
+"Features, random split",81.63,77.94,78.37,77.75
+"Features, LOPO",61.7,59.19,63.73,62.44

@@ -1,0 +1,8 @@
+,1st,2nd,3rd
+stand,Wrist Acc Z,Wrist Mag Z,Wrist Acc Y
+sit,Wrist Acc Z,Wrist Mag Z,Wrist Acc Y
+sit and talk,Wrist Acc Z,Wrist Mag Y,Wrist Mag Z
+walk,Wrist |Gyr|,Ankle |Mag|,Wrist Gyr Z
+walk and talk,Wrist Gyr Z,Wrist |Gyr|,Ankle |Mag|
+stairs,Ankle |Mag|,Ankle Acc Y,Wrist |Acc|
+stairs and talk,Ankle |Mag|,Ankle Mag Z,Wrist Acc Y

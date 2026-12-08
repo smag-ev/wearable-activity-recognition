@@ -1,0 +1,5 @@
+,"base paper D1xD2 (9 cl, own data)"
+SVM,90.85
+LR,90.29
+ANN,93.48
+RF,92.18

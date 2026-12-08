@@ -1,0 +1,15 @@
+,,D1->D2 7cl,D2->D1 7cl,D1->D2 4cl,D2->D1 4cl
+base K=0,SVM,56.75,57.94,89.01,93.36
+base K=0,LR,56.96,54.63,90.95,87.45
+base K=0,ANN,60.52,58.29,91.06,93.42
+base K=0,RF,59.88,62.48,90.03,94.2
+base K=0,ENS,60.37,57.83,91.28,90.47
+proposed,SVM,57.1,58.99,91.32,94.39
+proposed,LR,60.67,57.11,91.22,90.68
+proposed,ANN,59.27,59.99,91.54,95.19
+proposed,RF,57.64,61.02,91.25,95.59
+proposed,ENS,60.94,60.06,91.99,94.69
+"earlier (per-participant, full recording)",SVM,61.41,,90.27,
+"earlier (per-participant, full recording)",LR,59.52,,91.64,
+"earlier (per-participant, full recording)",ANN,61.04,,92.26,
+"earlier (per-participant, full recording)",RF,59.71,,91.93,
